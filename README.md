@@ -13,14 +13,6 @@
 
 ---
 
-## 📂 Current Projects
-
-- **C#**: Event and delegate exercises, generic utility tools  
-- **Godot**: 2D game experiments, engine exploration  
-- **Python**: Registration/login systems, GUI tools  
-
----
-
 ## 🔹 About Me
 
 - Enjoy learning by doing, problem-solving, and hands-on practice  
