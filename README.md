@@ -28,10 +28,4 @@
 
 ---
 
-## 📈 GitHub Stats
-
-![Latos's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=dark)
-
----
-
 💡 Open to collaboration and discussions — let's explore coding and game development together!
