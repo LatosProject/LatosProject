@@ -6,7 +6,7 @@
 
 ## 💻 Skills & Interests
 
-- **Languages**: C#, Python, C  
+- **Languages**: C/C#, Python, Rust
 - **Game Development**: Godot 2D / Pixel Art experiments  
 - **Tool Development**: macOS & Windows utilities  
 - **Databases & Networking**: SQLite, Redis, FastAPI  
