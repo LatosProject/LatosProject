@@ -6,7 +6,7 @@
 
 ## 💻 Skills & Interests
 
-- **Languages**: C/C#, Python, Rust, Golang, Lua, TypeScript
+- **Languages**: C++/C, C#, Python, Rust, Golang, Lua, TypeScript
 - **Game Development**: Godot 2D / Pixel Art experiments  
 - **Tool Development**: macOS & Windows utilities  
 - **Databases & Networking**: SQLite, Redis, FastAPI  
